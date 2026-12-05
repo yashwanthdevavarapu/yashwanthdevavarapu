@@ -14,7 +14,6 @@ B.Tech in Computer Science & Engineering (Hons.) from KL University (Top 5%, CGP
 - Architected and developed an 8-microservice internal developer platform using Java 21, Spring Boot, PostgreSQL, and AWS, integrating vulnerability management, FinOps, database operations, and infrastructure automation into a centralized platform; scaled adoption to 100+ applications across 50+ engineering teams.
 - Built LangGraph-based AI agents with MCP tool integrations to automate security scans, CVE detection, Jira ticket creation, and reporting; reduced manual triage and received the Director's Recognition Award for improving automation reliability.
 - Developed AI-driven container vulnerability remediation and validation pipelines spanning 15,000+ services and 4,000+ applications, reducing remediation time from several days to under one hour.
-- Designed and developed specialized AI agents for Java 8-to-21 application modernization, automating dependency analysis, code transformation, compatibility checks, testing, and validation workflows to reduce migration timelines from weeks to days.
 - Designed a hybrid AWS SES–Keycloak authorization model with dynamic role provisioning and self-service onboarding for 50+ teams; developed multi-account FinOps capabilities for cost analytics, anomaly detection, forecasting, and savings recommendations, alongside GitLab migration and CI/CD onboarding for 100+ repositories.
 
 **Barclays** · Software Engineering Intern · Jun 2024 – Jul 2024
@@ -86,18 +85,9 @@ Applications (Forthcoming)*
 | **[KafkaBench](https://github.com/yashwanthdevavarapu/KafkaBench)** | Java 17 benchmarking and regression-testing framework for Apache Kafka, with automated fault-injection scenarios verifying zero message loss across 311K acknowledged writes. |
 | **[ApexChat](https://github.com/yashwanthdevavarapu/ApexChat)** | Real-time chat application using WebSocket-based bidirectional communication and STOMP messaging, reducing communication latency by 50%. |
 
-### Awards & honors
-
-- KL Scholar (2021–2025) -- recognized for academic excellence at KL University
-- Smart India Hackathon 2022 -- National Finalist and Runner-up
-- Google DeepMind APAC Research Symposium 2026 -- Selected Student Delegate
-- Meta Open Source AI Hackathon -- Finalist
-- RPA Tech Club, KL University (2023–2024) -- Club Lead
-
 ### Links
 
 - Google Scholar: https://scholar.google.com/citations?user=mszLYGcAAAAJ&hl=en
 - LinkedIn: https://www.linkedin.com/in/yashwanthdevavarapu/
-- GitHub: https://github.com/yashwanthdevavarapu
 
 📫 yashwanthdevavarapu@gmail.com
